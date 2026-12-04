@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute maydoni rost yoki yo''lg''on bo''lishi kerak.'
   distinct: ':attribute maydonida qaytarilgan qiymatlar bor.'
   exists: 'Tanlangan :attribute yaroqsiz.'
+  file_too_large: ':attribute juda ham katta.'
+  file_upload_failed: ':attribute yuklanmadi.'
   filled: ':attribute maydonida qiymat bo''lishi kerak.'
   in: 'Tanlangan :attribute yaroqsiz.'
   not_in: 'Tanlangan :attribute yaroqsiz.'
